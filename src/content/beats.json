@@ -1,0 +1,7 @@
+{
+  "source": "fixed-grid",
+  "defaultIntervalSec": 0.5,
+  "bpm": 120,
+  "note": "Replace with beat timestamps (in seconds) extracted from public/audio/theme.mp3 when supplied. When empty or when sound is off, a fixed 0.5 s grid is used.",
+  "beats": []
+}

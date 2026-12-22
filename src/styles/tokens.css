@@ -1,0 +1,12 @@
+﻿:root {
+  --bg-night: #000;
+  --ink-cream: #fff6f2;
+  --ink-muted: #b1a7ab;
+  --accent-blush: #f39ab0;
+  --accent-rose: #e65d7d;
+  --accent-beat: #ef174b;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Noto Serif', Georgia, serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --shadow-focus: inset 0 0 0 1px var(--accent-blush);
+}

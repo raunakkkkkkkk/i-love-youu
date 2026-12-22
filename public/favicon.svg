@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FOREVER">
+  <rect width="64" height="64" rx="18" fill="#2d1f23" />
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#c8a878" stroke-opacity="0.45" stroke-width="1.2" />
+  <path
+    d="M32 45.5c-.6 0-1.2-.2-1.7-.6C21.8 38.4 16 32.8 16 25.9 16 21 19.7 17.5 24.3 17.5c2.9 0 5.6 1.4 7.7 3.8 2.1-2.4 4.8-3.8 7.7-3.8 4.6 0 8.3 3.5 8.3 8.4 0 6.9-5.8 12.5-14.3 19-.5.4-1.1.6-1.7.6Z"
+    fill="#d89aa2"
+  />
+</svg>

@@ -1,0 +1,51 @@
+{
+  "name": "forever",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/noto-sans": "^5.3.1",
+    "@fontsource/noto-sans-arabic": "^5.3.1",
+    "@fontsource/noto-sans-armenian": "^5.2.0",
+    "@fontsource/noto-sans-bengali": "^5.3.1",
+    "@fontsource/noto-sans-devanagari": "^5.3.2",
+    "@fontsource/noto-sans-ethiopic": "^5.2.0",
+    "@fontsource/noto-sans-georgian": "^5.2.0",
+    "@fontsource/noto-sans-gujarati": "^5.2.0",
+    "@fontsource/noto-sans-gurmukhi": "^5.2.0",
+    "@fontsource/noto-sans-hebrew": "^5.2.0",
+    "@fontsource/noto-sans-jp": "^5.3.2",
+    "@fontsource/noto-sans-kannada": "^5.2.0",
+    "@fontsource/noto-sans-khmer": "^5.2.0",
+    "@fontsource/noto-sans-kr": "^5.3.2",
+    "@fontsource/noto-sans-malayalam": "^5.2.0",
+    "@fontsource/noto-sans-myanmar": "^5.2.0",
+    "@fontsource/noto-sans-oriya": "^5.2.0",
+    "@fontsource/noto-sans-sc": "^5.3.2",
+    "@fontsource/noto-sans-sinhala": "^5.2.0",
+    "@fontsource/noto-sans-tamil": "^5.2.0",
+    "@fontsource/noto-sans-tc": "^5.2.0",
+    "@fontsource/noto-sans-telugu": "^5.2.0",
+    "@fontsource/noto-sans-thai": "^5.2.0",
+    "@fontsource/noto-serif": "^5.3.1",
+    "gsap": "^3.15.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

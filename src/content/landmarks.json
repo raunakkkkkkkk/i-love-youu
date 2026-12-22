@@ -1,0 +1,11 @@
+﻿{
+  "image": "portrait-cutout",
+  "features": [
+    { "id": "hair", "x": 0.738, "y": 0.349, "phrase": "ja-006", "arrival": 7.85, "leave": 8.12, "zoom": 3.24 },
+    { "id": "eyes", "x": 0.639, "y": 0.399, "phrase": "hi-008", "arrival": 9.38, "leave": 10.03, "zoom": 3.72 },
+    { "id": "smile", "x": 0.574, "y": 0.478, "phrase": "es-003", "arrival": 11.32, "leave": 12.04, "zoom": 3.58 },
+    { "id": "cheek", "x": 0.658, "y": 0.443, "phrase": "fr-002", "arrival": 13.21, "leave": 13.88, "zoom": 3.38 },
+    { "id": "shoulder", "x": 0.740, "y": 0.661, "phrase": "ar-010", "arrival": 14.78, "leave": 14.94, "zoom": 3.08 },
+    { "id": "hands", "x": 0.331, "y": 0.963, "phrase": "bn-009", "arrival": 16.01, "leave": 16.8, "zoom": 3.19 }
+  ]
+}
